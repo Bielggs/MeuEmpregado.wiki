@@ -45,7 +45,7 @@ Fluxo principal
 
 Ator: Usuário.
 
-Descrição: Indica as etapas de como cadastrar um modelo no sistema.
+Descrição: Indica as etapas de como pesquisar um modelo no sistema.
 
 ### Fluxo principal
 
@@ -74,7 +74,7 @@ b)	Retorna ao passo (4).
 
 Ator: Usuário.
 
-Descrição: Indica as etapas de como cadastrar um modelo no sistema.
+Descrição: Indica as etapas de como listar um modelo no sistema.
 
 ### Fluxo principal
 
@@ -93,7 +93,7 @@ Descrição: Indica as etapas de como exibir um modelo no sistema.
 
 ### Fluxo principal
 
-1. Sistema carrega os documento.
+1. Sistema carrega o documento.
 2. Sistema exibe documento.
 3. Caso de uso se encerra.
 
@@ -102,6 +102,7 @@ Descrição: Indica as etapas de como exibir um modelo no sistema.
 ### Diagrama de sequência
 
 ![](https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/diag%20seq.png)
+
 
 ### Descrição de casos de uso (Fase especificação)
 
@@ -128,6 +129,7 @@ Descrição: Indica as etapas de como exibir um modelo no sistema.
 10. Sistema exibe os documentos já cadastrados. Acionando o método DocumentoMB.DocCadastrados();
 
 11. Caso de uso se encerra;
+
 
 ### Diagrama de pacotes
 
