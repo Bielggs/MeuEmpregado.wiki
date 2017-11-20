@@ -12,20 +12,23 @@ Descrição: Indica as etapas de como cadastrar um modelo no sistema.
 
 Fluxo principal
 
-* 1. 1. Usuário seleciona AnexarImagem
-* 1. 1. Sistema apresenta os tipos de documentos.
-* 1. 1. Usuário seleciona o tipo de documento desejado
-* 1. 1. Usuário clica em Procurar.
-* 1. 1. Sistema exibe a tela de escolher arquivo a carregar
-* 1. 1. Usuário seleciona a imagem desejada
-* 1. 1. Sistema executa o CSU04.
-* 1. 1. Usuário clica em salvar.
-* 1. 1. Sistema exibe a mensagem "Documento Salvo".
-* 1. 1. Sistema exibe os documentos já cadastrados.
-* 1. 1. Caso de uso se encerra;
-* 1. 1. Fluxo Alternativo(6) Imagem não suportada.
+ Usuário seleciona AnexarImagem
 
-* 1. 1. a)	O sistema exibe a mensagem "Imagem não suportada" b)	Retorna ao passo (5).
+ Sistema apresenta os tipos de documentos.
+
+ Usuário seleciona o tipo de documento desejado
+
+ Usuário clica em Procurar.
+
+ Sistema exibe a tela de escolher arquivo a carregar
+ Usuário seleciona a imagem desejada
+ Sistema executa o CSU04.
+ Usuário clica em salvar.
+ Sistema exibe a mensagem "Documento Salvo".
+ Sistema exibe os documentos já cadastrados.
+ Caso de uso se encerra;
+ Fluxo Alternativo(6) Imagem não suportada.
+ a)	O sistema exibe a mensagem "Imagem não suportada" b)	Retorna ao passo (5).
 
  
 
