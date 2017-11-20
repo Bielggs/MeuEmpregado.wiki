@@ -15,28 +15,29 @@ Fluxo principal
 
 1.  Usuário seleciona AnexarImagem
 
-1.  Sistema apresenta os tipos de documentos.
+2.  Sistema apresenta os tipos de documentos.
 
-1.  Usuário seleciona o tipo de documento desejado
+3.  Usuário seleciona o tipo de documento desejado
 
-1.  Usuário clica em Procurar.
+4.  Usuário clica em Procurar.
 
-1.  Sistema exibe a tela de escolher arquivo a carregar.
+5.  Sistema exibe a tela de escolher arquivo a carregar.
 
-1.  Usuário seleciona a imagem desejada.
+6.  Usuário seleciona a imagem desejada.
 
-1.  Sistema executa o CSU04.
+7.  Sistema executa o CSU04.
 
-1.  Usuário clica em salvar.
+8.  Usuário clica em salvar.
 
-1.  Sistema exibe a mensagem "Documento Salvo".
+9.  Sistema exibe a mensagem "Documento Salvo".
 
-1.  Sistema exibe os documentos já cadastrados.
+10.  Sistema exibe os documentos já cadastrados.
 
-1.  Caso de uso se encerra;
+11.  Caso de uso se encerra;
 
 ###  Fluxo Alternativo(6) Imagem não suportada.
- a)	O sistema exibe a mensagem "Imagem não suportada" b)	Retorna ao passo (5).
+ a)	O sistema exibe a mensagem "Imagem não suportada"
+ b)	Retorna ao passo (5).
 
  
 
@@ -50,17 +51,17 @@ Descrição: Indica as etapas de como cadastrar um modelo no sistema.
 
 1. Usuário seleciona Pesquisar documentos.
 
-1. Sistema exibe a tela.
+2. Sistema exibe a tela.
 
-1. Sistema carrega os tipos de documentos.
+3. Sistema carrega os tipos de documentos.
 
-1. Usuário seleciona o documento desejado.
+4. Usuário seleciona o documento desejado.
 
-1. Usuário clica em pesquisar.
+5. Usuário clica em pesquisar.
 
-1. Sistema executa o CS03.
+6. Sistema executa o CS03.
 
-1. Caso de uso se encerra.
+7. Caso de uso se encerra.
 
 ### Fluxo Alternativo(5) Documento não encontrado.
 
@@ -79,21 +80,22 @@ Descrição: Indica as etapas de como cadastrar um modelo no sistema.
 
 1. Sistema carrega os tipos de documentos.
 
-1. Sistema lista os documentos pesquisados.
+2. Sistema lista os documentos pesquisados.
 
-1. Caso de uso se encerra.
+3. Caso de uso se encerra.
 
-1. CSU04 Exibir Documento.
+
+### CSU04 Exibir Documento.
 
 Ator: Usuário.
 
-Descrição: Indica as etapas de como cadastrar um modelo no sistema.
+Descrição: Indica as etapas de como exibir um modelo no sistema.
 
 ### Fluxo principal
 
-Sistema carrega os documento.
-Sistema exibe documento.
-Caso de uso se encerra.
+1. Sistema carrega os documento.
+2. Sistema exibe documento.
+3. Caso de uso se encerra.
 
 
 
