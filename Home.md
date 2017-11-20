@@ -64,7 +64,8 @@ Descrição: Indica as etapas de como cadastrar um modelo no sistema.
 
 ### Fluxo Alternativo(5) Documento não encontrado.
 
-a)	O sistema exibe a mensagem “Documento não encontrado" b)	Retorna ao passo (4).
+a)	O sistema exibe a mensagem “Documento não encontrado" 
+b)	Retorna ao passo (4).
 
  
 
@@ -96,6 +97,9 @@ Caso de uso se encerra.
 
 
 
+### Diagrama de sequência
+
+https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/diag%20seq.png
 
 ### Descrição de casos de uso (Fase especificação)
 
@@ -103,22 +107,35 @@ Caso de uso se encerra.
 
 1. Usuário seleciona AnexarImagem.
 
-1. Sistema apresenta os tipos de documento. Acionando o método Tipodocumento.Listar();
+2. Sistema apresenta os tipos de documento. Acionando o método Tipodocumento.Listar();
 
-1. Usuário seleciona o tipo de documento desejado.
+3. Usuário seleciona o tipo de documento desejado.
 
-1. Usuário clica em Procurar. Acionando o método Servlet.doPost() & Facade.CarregarImagem();
+4. Usuário clica em Procurar. Acionando o método DocumentoMB.Carregar();
 
-1. Sistema exibe a tela de escolher arquivo a carregar.
+5. Sistema exibe a tela de escolher arquivo a carregar.
 
-1. Usuário seleciona a imagem desejada.
+6. Usuário seleciona a imagem desejada.
 
-1. Sistema exibe a imagem. Acionando o método Servlet.doPost.carregarImagem();
+7. Sistema exibe a imagem. Acionando o método DocumentoMB.carregarImagem();
 
-1. Usuário clica em salvar. Acionando o método Servlet.SalvarImagem();
+8. Usuário clica em salvar. Acionando o método DocumentoMb.SalvarAction();
 
-1. Sistema exibe a mensagem "Documento Salvo".
+9. Sistema exibe a mensagem "Documento Salvo".
 
-1. Sistema exibe os documentos já cadastrados. Acionando o método Servlet.DocCadastrados();
+10. Sistema exibe os documentos já cadastrados. Acionando o método DocumentoMB.DocCadastrados();
 
-1. Caso de uso se encerra;
+11. Caso de uso se encerra;
+
+### Diagrama de pacotes
+
+https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/Diagrama%20de%20pacotes%20projeto.png
+
+### Diagrama de classes 
+
+https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/doagrama%20de%20classes.png
+
+### Diagrama de Entidade Relacionamento (DER)
+
+https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/Derrrrr.PNG
+
