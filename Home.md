@@ -16,23 +16,23 @@ Fluxo principal
 
 1.  Sistema apresenta os tipos de documentos.
 
- Usuário seleciona o tipo de documento desejado
+1.  Usuário seleciona o tipo de documento desejado
 
- Usuário clica em Procurar.
+1.  Usuário clica em Procurar.
 
- Sistema exibe a tela de escolher arquivo a carregar.
+1.  Sistema exibe a tela de escolher arquivo a carregar.
 
- Usuário seleciona a imagem desejada.
+1.  Usuário seleciona a imagem desejada.
 
- Sistema executa o CSU04.
+1.  Sistema executa o CSU04.
 
- Usuário clica em salvar.
+1.  Usuário clica em salvar.
 
- Sistema exibe a mensagem "Documento Salvo".
+1.  Sistema exibe a mensagem "Documento Salvo".
 
- Sistema exibe os documentos já cadastrados.
+1.  Sistema exibe os documentos já cadastrados.
 
- Caso de uso se encerra;
+1.  Caso de uso se encerra;
 
 ###  Fluxo Alternativo(6) Imagem não suportada.
  a)	O sistema exibe a mensagem "Imagem não suportada" b)	Retorna ao passo (5).
@@ -45,15 +45,21 @@ Ator: Usuário.
 
 Descrição: Indica as etapas de como cadastrar um modelo no sistema.
 
-Fluxo principal
+### Fluxo principal
 
-Usuário seleciona Pesquisar documentos.
-Sistema exibe a tela.
-Sistema carrega os tipos de documentos.
-Usuário seleciona o documento desejado.
-Usuário clica em pesquisar.
-Sistema executa o CS03.
-Caso de uso se encerra.
+1. Usuário seleciona Pesquisar documentos.
+
+1. Sistema exibe a tela.
+
+1. Sistema carrega os tipos de documentos.
+
+1. Usuário seleciona o documento desejado.
+
+1. Usuário clica em pesquisar.
+
+1. Sistema executa o CS03.
+
+1. Caso de uso se encerra.
 
 ### Fluxo Alternativo(5) Documento não encontrado.
 
@@ -67,12 +73,15 @@ Ator: Usuário.
 
 Descrição: Indica as etapas de como cadastrar um modelo no sistema.
 
-Fluxo principal
+### Fluxo principal
 
-Sistema carrega os tipos de documentos.
-Sistema lista os documentos pesquisados.
-Caso de uso se encerra.
-CSU04 Exibir Documento
+1. Sistema carrega os tipos de documentos.
+
+1. Sistema lista os documentos pesquisados.
+
+1. Caso de uso se encerra.
+
+1. CSU04 Exibir Documento.
 
 Ator: Usuário.
 
@@ -91,15 +100,24 @@ Caso de uso se encerra.
 
 ### CSU01 Anexar Imagem
 
-Usuário seleciona AnexarImagem
-Sistema apresenta os tipos de documento. Acionando o método Tipodocumento.Listar();
-Usuário seleciona o tipo de documento desejado
-Usuário clica em Procurar. Acionando o método Servlet.doPost() & Facade.CarregarImagem();
-Sistema exibe a tela de escolher arquivo a carregar
-Usuário seleciona a imagem desejada
-Sistema exibe a imagem. Acionando o método Servlet.doPost.carregarImagem();
-Usuário clica em salvar. Acionando o método Servlet.SalvarImagem();
-Sistema exibe a mensagem "Documento Salvo".
-Sistema exibe os documentos já cadastrados. Acionando o método Servlet.DocCadastrados();
-Caso de uso se encerra;
-Diagrama de Classes
+1. Usuário seleciona AnexarImagem.
+
+1. Sistema apresenta os tipos de documento. Acionando o método Tipodocumento.Listar();
+
+1. Usuário seleciona o tipo de documento desejado.
+
+1. Usuário clica em Procurar. Acionando o método Servlet.doPost() & Facade.CarregarImagem();
+
+1. Sistema exibe a tela de escolher arquivo a carregar.
+
+1. Usuário seleciona a imagem desejada.
+
+1. Sistema exibe a imagem. Acionando o método Servlet.doPost.carregarImagem();
+
+1. Usuário clica em salvar. Acionando o método Servlet.SalvarImagem();
+
+1. Sistema exibe a mensagem "Documento Salvo".
+
+1. Sistema exibe os documentos já cadastrados. Acionando o método Servlet.DocCadastrados();
+
+1. Caso de uso se encerra;
