@@ -99,7 +99,7 @@ Caso de uso se encerra.
 
 ### Diagrama de sequência
 
-![]https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/diag%20seq.png
+![](https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/diag%20seq.png)
 
 ### Descrição de casos de uso (Fase especificação)
 
@@ -129,13 +129,13 @@ Caso de uso se encerra.
 
 ### Diagrama de pacotes
 
-![]https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/Diagrama%20de%20pacotes%20projeto.png
+![](https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/Diagrama%20de%20pacotes%20projeto.png)
 
 ### Diagrama de classes 
 
-![]https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/doagrama%20de%20classes.png
+![](https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/doagrama%20de%20classes.png)
 
 ### Diagrama de Entidade Relacionamento (DER)
 
-![]https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/Derrrrr.PNG
+![](https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/Derrrrr.PNG)
 
