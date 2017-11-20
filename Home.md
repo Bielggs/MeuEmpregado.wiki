@@ -1,4 +1,5 @@
 # Diagrama de casos de uso
+![](https://github.com/Bielggs/MeuEmpregado/blob/master/WebContent/Diagramas/Caso%20de%20uso%20projeto.png)
 
 
 
